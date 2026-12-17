@@ -1,0 +1,8 @@
+*.exe
+*.com
+*.obj
+*.lst
+*.map
+*.bak
+*.~asm
+.DS_Store
